@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Lasya Pasumarthi | UI/UX Designer & Developer</title>
+  <meta name="description" content="Portfolio of Sri Lasya Pasumarthi - UI/UX Designer & CS Student bridging usability, accessibility, and technical feasibility.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&family=Outfit:wght@300..900&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background sparkle canvas or floating doodles -->
+  <div class="sparkles-container" id="sparkles-container"></div>
+
+  <!-- Header Section -->
+  <header class="main-header">
+    <div class="header-logo">
+      <span class="logo-name">sri lasya</span>
+      <span class="sparkle-icon">✨</span>
+    </div>
+    <nav class="header-nav">
+      <button class="nav-btn" onclick="scrollToSection('explore')">projects</button>
+      <button class="nav-btn" onclick="switchWindowTab('about-tab')">about</button>
+      <button class="nav-btn" onclick="switchWindowTab('skills-tab')">skills</button>
+      <button class="nav-btn cta-btn" onclick="openContactModal()">let's connect! <span class="heart-icon">💜</span></button>
+    </nav>
+  </header>
+
+  <!-- Main Hero Retro Window -->
+  <main class="hero-section">
+    <div class="retro-window" id="hero-window">
+      
+      <!-- Window Title Bar -->
+      <div class="window-header">
+        <div class="window-controls">
+          <span class="control-dot close-dot"></span>
+          <span class="control-dot minimize-dot"></span>
+          <span class="control-dot expand-dot"></span>
+        </div>
+        <div class="window-title-address">
+          <span class="lock-icon">🔒</span>
+          <span class="address-text" id="window-address">srilasya.design/home</span>
+        </div>
+        <div class="window-nav-icons">
+          <button class="win-nav-btn" onclick="switchWindowTab('home-tab')" title="Home">
+            <svg class="win-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </button>
+          <button class="win-nav-btn" onclick="switchWindowTab('about-tab')" title="About Me">
+            <svg class="win-icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          </button>
+          <button class="win-nav-btn" id="favorite-btn" onclick="triggerHeartBurst()" title="Love">
+            <svg class="win-icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Window Workspace Content Areas -->
+      <div class="window-body">
+        
+        <!-- Tab 1: HOME (Default View) -->
+        <div class="window-tab-content active" id="home-tab">
+          <div class="intro-grid">
+            <div class="intro-text-side">
+              <div class="speech-bubble">
+                <span class="bubble-heart">❤️</span>
+                <span class="bubble-text">hi! i'm sri lasya ✨</span>
+              </div>
+              <h1 class="hero-heading">I design interactive experiences that make technology feel more human & accessible.</h1>
+              <p class="hero-subtext">
+                UI/UX Designer & Software Engineer. Currently building digital products that blend technical feasibility with human-centered aesthetics.
+              </p>
+              <div class="intro-actions">
+                <button class="action-btn filled-purple" onclick="scrollToSection('explore')">view my work &rarr;</button>
+                <button class="action-btn outline-btn" onclick="switchWindowTab('about-tab')">about me 😊</button>
+              </div>
+            </div>
+            
+            <div class="intro-illustration-side">
+              <div class="illustration-container">
+                <img src="assets/hero-illustration.png" alt="Sri Lasya Coding Cozy Illustration" class="hero-image">
+                <!-- Sticky Note Overlay -->
+                <div class="sticky-note">
+                  <span class="sticky-text">designing with curiosity & care ✨</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: ABOUT (Details Bio) -->
+        <div class="window-tab-content" id="about-tab">
+          <div class="about-grid">
+            <div class="about-bio-side">
+              <h2 class="section-title-sm">who am i? 🌸</h2>
+              <p class="about-para">
+                I'm a <strong>UI/UX Designer</strong> with a solid foundation in <strong>Computer Science & Data Science</strong>. I love solving complex user problems by creating clean wireframes, interactive prototypes, and unified design systems.
+              </p>
+              <p class="about-para">
+                My technical background allows me to collaborate closely with developers and ensure that designs are not just visually delightful, but also accessible, performant, and feasible.
+              </p>
+              <div class="education-card">
+                <h3>education 📚</h3>
+                <ul class="edu-list">
+                  <li>
+                    <strong>B.Tech, CS (Data Science)</strong> — Expected May 2026
+                    <br><span class="edu-detail">NRI Institute of Technology (90%)</span>
+                  </li>
+                  <li>
+                    <strong>Intermediate (Science)</strong> — 2022
+                    <br><span class="edu-detail">Sarada Educational Institutions (95%)</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="about-achievements-side">
+              <h2 class="section-title-sm">highlights & achievements 🏆</h2>
+              <div class="achievement-pill">
+                <span class="ach-icon">📜</span>
+                <span class="ach-text"><strong>Patent Published</strong> (Feb 2026) — MobileNetV2-Based Plant Leaf Disease Detection</span>
+              </div>
+              <div class="achievement-pill">
+                <span class="ach-icon">🎓</span>
+                <span class="ach-text"><strong>PMKVY Python Trainer</strong> — Designed & delivered a 3-month coding curriculum</span>
+              </div>
+              <div class="achievement-pill">
+                <span class="ach-icon">🚀</span>
+                <span class="ach-text"><strong>Hackathon Participant</strong> — Built cross-functional sprint products under tight deadlines</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: SKILLS & CERTIFICATIONS -->
+        <div class="window-tab-content" id="skills-tab">
+          <div class="skills-grid-container">
+            <div class="skills-column">
+              <h2 class="section-title-sm">design toolbox 🎨</h2>
+              <div class="skill-tags-group">
+                <span class="skill-tag dt">User Research</span>
+                <span class="skill-tag dt">User Personas</span>
+                <span class="skill-tag dt">Information Architecture</span>
+                <span class="skill-tag dt">Wireframing</span>
+                <span class="skill-tag dt">Prototyping</span>
+                <span class="skill-tag dt">Usability Testing</span>
+                <span class="skill-tag dt">Design Systems</span>
+                <span class="skill-tag dt">Responsive Design</span>
+                <span class="skill-tag dt">Figma</span>
+                <span class="skill-tag dt">FigJam</span>
+                <span class="skill-tag dt">Adobe Photoshop</span>
+                <span class="skill-tag dt">Canva</span>
+              </div>
+            </div>
+            
+            <div class="skills-column">
+              <h2 class="section-title-sm">code & data 💻</h2>
+              <div class="skill-tags-group">
+                <span class="skill-tag tech">Python</span>
+                <span class="skill-tag tech">JavaScript</span>
+                <span class="skill-tag tech">HTML5 & CSS3</span>
+                <span class="skill-tag tech">SQL</span>
+                <span class="skill-tag tech">React.js</span>
+                <span class="skill-tag tech">Flask</span>
+                <span class="skill-tag tech">Git / GitHub</span>
+                <span class="skill-tag tech">VS Code</span>
+                <span class="skill-tag tech">Power BI</span>
+                <span class="skill-tag tech">Agile / Scrum</span>
+              </div>
+            </div>
+
+            <div class="skills-column full-width">
+              <h2 class="section-title-sm">certifications 🎖️</h2>
+              <div class="certs-container">
+                <div class="cert-item">
+                  <span class="cert-logo">Google</span>
+                  <div class="cert-info">
+                    <strong>Google UX Design Professional Certificate</strong>
+                    <span>Google / Coursera</span>
+                  </div>
+                </div>
+                <div class="cert-item">
+                  <span class="cert-logo ms">Microsoft</span>
+                  <div class="cert-info">
+                    <strong>DP-100: Azure Data Scientist Associate</strong>
+                    <span>Microsoft</span>
+                  </div>
+                </div>
+                <div class="cert-item">
+                  <span class="cert-logo ms">AI</span>
+                  <div class="cert-info">
+                    <strong>Generative AI & Agentforce Specialist</strong>
+                    <span>Microsoft / Salesforce</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Window Bottom Media Player Controller -->
+      <div class="window-footer">
+        <div class="media-controls-left">
+          <button class="media-btn play-pause-btn" id="play-pause" onclick="toggleMusic()" title="Play Beats">
+            <svg class="media-icon" id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="media-icon hidden" id="pause-icon" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+          </button>
+          <button class="media-btn" id="stop-btn" onclick="stopMusic()" title="Stop Beats">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M6 6h12v12H6z"/></svg>
+          </button>
+          <button class="media-btn" onclick="switchWindowTab('skills-tab')" title="Toolbox">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M4 8h4V4H4v4zm6 12h4v-4h-4v4zm-6 0h4v-4H4v4zm0-6h4v-4H4v4zm6-6h4V4h-4v4zm6 12h4v-4h-4v4zm-6-6h4v-4h-4v4zm6-6v4h4V4h-4zm0 10h4v-4h-4v4z"/></svg>
+          </button>
+          <button class="media-btn" onclick="switchWindowTab('home-tab')" title="Reset Home">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+          </button>
+          <button class="media-btn" id="footer-fav-btn" onclick="triggerHeartBurst()" title="Love">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </button>
+        </div>
+        <div class="media-track-info">
+          <span class="track-status">Lo-fi coding beats loop</span>
+          <span class="track-timer" id="track-timer">00:00</span>
+          <!-- Audio Visualizer Bars -->
+          <div class="music-visualizer" id="visualizer">
+            <span class="bar bar1"></span>
+            <span class="bar bar2"></span>
+            <span class="bar bar3"></span>
+            <span class="bar bar4"></span>
+          </div>
+        </div>
+        <div class="media-controls-right">
+          <button class="media-btn" onclick="navigateTab(-1)" title="Prev Tab">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M15.41 16.59L10.83 12l4.58-4.59L14 6l-6 6 6 6 1.41-1.41z"/></svg>
+          </button>
+          <button class="media-btn" onclick="navigateTab(1)" title="Next Tab">
+            <svg class="media-icon" viewBox="0 0 24 24"><path d="M8.59 16.58L13.17 12 8.59 7.41 10 6l6 6-6 6-1.41-1.42z"/></svg>
+          </button>
+        </div>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Audio Element (Quiet lo-fi track loop) -->
+  <audio id="bg-music" loop src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"></audio>
+
+  <!-- What I Do Section -->
+  <section class="what-i-do-section">
+    <div class="section-decor">
+      <h2 class="section-title">what i do <span class="sparkle-icon">✨</span></h2>
+      <p class="section-subtitle">
+        I'm a digital product designer and interactive builder. Combining visual aesthetics with systematic code to create intuitive systems.
+      </p>
+    </div>
+    
+    <div class="services-grid">
+      <!-- Service 1 -->
+      <div class="service-card" style="--card-hover-color: var(--pink-soft);">
+        <div class="service-icon-box" style="background-color: #fce4ec;">
+          <svg class="service-icon" style="stroke: #e91e63;" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9"></path>
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+          </svg>
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>User flows, wireframing, high-fidelity mockups, and interactive prototypes built with deep user research.</p>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card" style="--card-hover-color: var(--blue-soft);">
+        <div class="service-icon-box" style="background-color: #e3f2fd;">
+          <svg class="service-icon" style="stroke: #1e88e5;" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </div>
+        <h3>Frontend Dev</h3>
+        <p>Responsive, semantic layout coding in HTML/CSS/JS and React.js to bring interactive wireframes to life.</p>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card" style="--card-hover-color: var(--green-soft);">
+        <div class="service-icon-box" style="background-color: #e8f5e9;">
+          <svg class="service-icon" style="stroke: #43a047;" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+        </div>
+        <h3>Data & Analytics</h3>
+        <p>Designing interactive Power BI dashboard reports and clean machine learning UI workflow pipelines.</p>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card" style="--card-hover-color: var(--peach-soft);">
+        <div class="service-icon-box" style="background-color: #fff3e0;">
+          <svg class="service-icon" style="stroke: #fb8c00;" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+          </svg>
+        </div>
+        <h3>Design Systems</h3>
+        <p>Standardizing layouts, color hierarchies, typography tokens, and reusable components for product scaling.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Click to Explore) -->
+  <section class="explore-section" id="explore">
+    <div class="section-decor">
+      <h2 class="section-title">click to explore <span class="sparkle-icon">✨</span></h2>
+      <p class="section-subtitle">A collection of internships and standalone projects crossing UI design, frontend code, and ML models.</p>
+    </div>
+
+    <div class="explore-list">
+      <!-- Project 1 -->
+      <div class="explore-item" onclick="openProjectModal('xfleet')">
+        <div class="explore-badge font-purple">
+          <div class="badge-inner">XFleet</div>
+        </div>
+        <div class="explore-details">
+          <h3>XFleet &mdash; Logistics & Delivery Platform</h3>
+          <p>Led end-to-end design & Interactive Figma Prototypes for package tracking, routing, customer forms, and SMS workflows.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-purple">ui/ux</span>
+            <span class="p-tag p-tag-purple">logistics</span>
+            <span class="p-tag p-tag-purple">design system</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-purple">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="explore-item" onclick="openProjectModal('hireedge')">
+        <div class="explore-badge font-blue">
+          <div class="badge-inner">HireEdge</div>
+        </div>
+        <div class="explore-details">
+          <h3>HireEdge &mdash; Recruitment Platform UI/UX</h3>
+          <p>Designed complete recruiter & applicant dashboards. Simplified flows for applicant tracking and recruiter communications.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-blue">dashboard</span>
+            <span class="p-tag p-tag-blue">recruitment</span>
+            <span class="p-tag p-tag-blue">saas design</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-blue">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="explore-item" onclick="openProjectModal('plant-disease')">
+        <div class="explore-badge font-green">
+          <div class="badge-inner">MobileNetV2</div>
+        </div>
+        <div class="explore-details">
+          <h3>Plant Disease Classification (Patent Published)</h3>
+          <p>Designed the classification pipeline and friendly web interface to diagnose plant health using MobileNetV2.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-green">computer vision</span>
+            <span class="p-tag p-tag-green">patent</span>
+            <span class="p-tag p-tag-green">ml web app</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-green">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="explore-item" onclick="openProjectModal('hireshala')">
+        <div class="explore-badge font-orange">
+          <div class="badge-inner">HireShala</div>
+        </div>
+        <div class="explore-details">
+          <h3>HireShala &mdash; Internship & Career Onboarding</h3>
+          <p>Redesigned internship onboarding flows, list maps, and user profile management systems.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-orange">career portal</span>
+            <span class="p-tag p-tag-orange">ui/ux research</span>
+            <span class="p-tag p-tag-orange">onboarding</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-orange">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="explore-item" onclick="openProjectModal('ecommerce')">
+        <div class="explore-badge font-pink">
+          <div class="badge-inner">MERN Store</div>
+        </div>
+        <div class="explore-details">
+          <h3>E-Commerce Store (MERN Stack)</h3>
+          <p>Built role-based dashboard control portals, checkout gateways, and database integrations.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-pink">mongodb</span>
+            <span class="p-tag p-tag-pink">react.js</span>
+            <span class="p-tag p-tag-pink">node / express</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-pink">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="explore-item" onclick="openProjectModal('testing-framework')">
+        <div class="explore-badge font-purple">
+          <div class="badge-inner">Selenium</div>
+        </div>
+        <div class="explore-details">
+          <h3>Automated Browser Testing Framework</h3>
+          <p>Designed validation engines covering authentication, form responses, and cross-browser consistency.</p>
+          <div class="explore-tags">
+            <span class="p-tag p-tag-purple">python</span>
+            <span class="p-tag p-tag-purple">selenium</span>
+            <span class="p-tag p-tag-purple">testing qa</span>
+          </div>
+        </div>
+        <button class="explore-arrow-btn arrow-purple">
+          <svg class="arrow-icon" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Experience Timeline Section -->
+  <section class="experience-section">
+    <div class="section-decor">
+      <h2 class="section-title">where i've worked <span class="sparkle-icon">💼</span></h2>
+      <p class="section-subtitle">Professional growth and hands-on industry contributions.</p>
+    </div>
+
+    <div class="timeline">
+      <!-- Exp 1 -->
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <h3>UI/UX Design Intern</h3>
+          <span class="timeline-date">Wyreflow Technologies (Remote) | Current</span>
+        </div>
+        <p>Led end-to-end design iterations, simplified logistics flows for <strong>XFleet</strong>, redesigned recruitment workflows for <strong>HireEdge</strong>, and designed profile creation onboarding pipelines for <strong>HireShala</strong>. Built responsive components and standardized UI structures.</p>
+      </div>
+
+      <!-- Exp 2 -->
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <h3>Software Engineering Intern</h3>
+          <span class="timeline-date">Infosys Springboard | Jan &ndash; Mar 2025</span>
+        </div>
+        <p>Designed and built a multi-user finance portal (Flask/SQLite) in Agile sprint cycles. Supervised user-satisfaction testing and debugging cycles, keeping workflows aligned.</p>
+      </div>
+
+      <!-- Exp 3 -->
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <h3>Power BI & Data Intern</h3>
+          <span class="timeline-date">Cognifyz | Jul &ndash; Aug 2024</span>
+        </div>
+        <p>Created interactive dashboards with clear visualization flows, structuring metrics to support stakeholder decision workflows.</p>
+      </div>
+
+      <!-- Exp 4 -->
+      <div class="timeline-card">
+        <div class="timeline-header">
+          <h3>AI Intern</h3>
+          <span class="timeline-date">AICTE TechSaksham | Jan &ndash; Feb 2025</span>
+        </div>
+        <p>Constructed automation processes for Python datasets and evaluated machine learning backend scripts to trace pipeline errors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Area -->
+  <footer class="footer-console">
+    <div class="console-box">
+      <div class="console-decor">
+        <span class="console-dot"></span>
+        <span class="console-dot"></span>
+        <span class="console-dot"></span>
+      </div>
+      <div class="console-content">
+        <p class="console-heading">Thanks for stopping by! 🌟</p>
+        <p class="console-text">Let's build something thoughtful and playful together.</p>
+        <button class="say-hi-btn" onclick="openContactModal()">
+          <span>say hi!</span>
+          <svg class="mail-icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </button>
+      </div>
+      <div class="console-mini-game">
+        <div class="game-controller">
+          <div class="game-dpad">
+            <span class="d-up"></span>
+            <span class="d-down"></span>
+            <span class="d-left"></span>
+            <span class="d-right"></span>
+          </div>
+          <div class="game-buttons">
+            <span class="btn-a" onclick="playGameSound('a')">A</span>
+            <span class="btn-b" onclick="playGameSound('b')">B</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-details">
+      <p>&copy; 2026 Sri Lasya Pasumarthi. Made with 💜, curiosity & care.</p>
+    </div>
+  </footer>
+
+  <!-- Retro Modals for Project Case Studies -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="retro-modal">
+      <div class="modal-header">
+        <div class="window-controls">
+          <span class="control-dot close-dot" onclick="closeProjectModal()"></span>
+        </div>
+        <h3 id="modal-project-title">Project Title</h3>
+      </div>
+      <div class="modal-body" id="modal-project-body">
+        <!-- Content will be injected dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div class="modal-overlay" id="contact-modal">
+    <div class="retro-modal contact-modal-card">
+      <div class="modal-header">
+        <div class="window-controls">
+          <span class="control-dot close-dot" onclick="closeContactModal()"></span>
+        </div>
+        <h3>let's connect! 💌</h3>
+      </div>
+      <div class="modal-body">
+        <p class="contact-intro">I'd love to chat about UI/UX opportunities, engineering projects, or just talk design!</p>
+        
+        <div class="contact-methods">
+          <div class="contact-item" onclick="copyEmail()">
+            <span class="contact-label">Email:</span>
+            <div class="contact-value-box">
+              <span id="email-text">srilasyapasumarthi@gmail.com</span>
+              <button class="copy-badge" id="copy-btn">copy 📋</button>
+            </div>
+          </div>
+          
+          <div class="contact-links-grid">
+            <a href="https://linkedin.com/in/pasumarthi-srilasya" target="_blank" class="social-link-card ln">
+              <span>LinkedIn 💼</span>
+            </a>
+            <a href="https://github.com/srilasya-2005" target="_blank" class="social-link-card gh">
+              <span>GitHub 💻</span>
+            </a>
+            <a href="tel:+919393998791" class="social-link-card ph">
+              <span>Call Me 📱</span>
+            </a>
+          </div>
+        </div>
+        
+        <div class="feedback-alert hidden" id="toast-message">Email copied to clipboard! 🌸</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Javascript Code -->
+  <script src="script.js"></script>
+</body>
+</html>
